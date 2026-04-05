@@ -74,8 +74,6 @@ class HeartParticleSystem {
 
     const minSide = Math.min(this.width, this.height);
     this.baseScale = Math.max(6.8, minSide / 42);
-    this.heartSize = minSide;
-
     const viewportFactor = Math.min((this.width * this.height) / 420000, 1.55);
     this.baseDensity = Math.floor(1200 * viewportFactor + 700);
     this.haloSpread = Math.max(10, minSide * 0.028);
